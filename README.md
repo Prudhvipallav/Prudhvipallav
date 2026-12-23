@@ -25,13 +25,6 @@ I'm a third-year B.Tech student in AI & Data Science at JNN Institute of Enginee
   </picture>
 </a>
 
-<a href="https://github.com/Prudhvipallav">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prudhvipallav/Prudhvipallav/output/streak-dark.svg">
-    <img src="https://raw.githubusercontent.com/Prudhvipallav/Prudhvipallav/output/streak-light.svg" width="100%" alt="Contribution streak: current streak, longest streak and contributions in the last 12 months, redrawn every night">
-  </picture>
-</a>
-
 ### Open source
 
 I contribute to CHAOSS, the open-source project that measures the health of open-source communities. Each pull request below was run and tested on my own machine before it went up for review.
